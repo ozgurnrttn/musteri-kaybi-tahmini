@@ -6,6 +6,19 @@ IBM Telco Customer Churn verisiyle uçtan uca churn tahmini: keşifsel analiz,
 **Ana teslimat:** `rapor.html` — tek dosyalık, tarayıcıda açılan analiz raporu.
 Grafikler gömülü SVG'dir; dış bağlantı veya internet gerektirmez.
 
+<!-- ozet -->
+## Özet
+
+| | |
+|---|---|
+| **Sorun** | Abonelik işinde müşterinin ayrıldığını ancak ayrıldıktan sonra öğrenmek. Sınırlı bir elde tutma ekibi bu hafta kimi aramalı? |
+| **Yaklaşım** | 7.043 telekom müşterisiyle üç modeli çapraz doğrulamayla karşılaştırdım (ROC-AUC 0,830–0,845), olasılığı lift tablosuyla öncelik sırasına çevirdim ve müşterileri üç risk grubuna ayırdım. |
+| **Bulgu** | Doğruluk bu veride işe yaramıyor: %73,8, hiçbir şey yapmayan modelin yalnızca 0,3 puan üstünde. En riskli %10'da isabet rastgele aramanın 2,85 katı; yüksek risk grubu müşterilerin %35'i ama kaybedilen aylık gelirin %75'ini taşıyor. |
+| **Önerilen aksiyon** | Yüksek risk grubunu elde tutma ekibi arasın, sözleşme yükseltme ve teknik destek teklif edilsin; orta risk grubuna otomatik ve düşük maliyetli önlemler. İşaretlenenlerin bir kısmına dokunmayıp etkiyi kontrol grubuyla ölçmek. |
+
+Ayrıntılı anlatım: [ozgurnurettinozturk.com/musteri-kaybi-tahmini](https://ozgurnurettinozturk.com/musteri-kaybi-tahmini)
+<!-- /ozet -->
+
 ## Sonuçlar
 
 | Model | ROC-AUC (test) | ROC-AUC (5 kat CV) | Duyarlılık |
